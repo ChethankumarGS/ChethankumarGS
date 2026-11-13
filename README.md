@@ -13,7 +13,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Java+%7C+Python+%7C+MERN+Stack;Cloud+%26+DevOps+on+AWS;Building+low-latency%2C+scalable+systems;Building+Sarathi+-+an+Android+scholarship+app" alt="Typing SVG" />
 </p>
 <h5 align="center">SWE Intern @ Mysa (Fintech) '26 | Full Stack &amp; DevOps Intern @ TechSonIX Solutions '25 | Full Stack Dev Intern @ InLighnX Global '25 | B.E. Information Science and Engineering, Dayananda Sagar College of Engineering '26</h5>
-<h6 align="center">right now exploring the corners of the tech and fascinated by the concept of virtualization. interested and experienced in building low-latency, scalable applications, and love to work closely with cloud infrastructure and database optimization. and I'm open to FTE roles in Cloud computing, DevOps, Full stack with AI and Dev (web and mobile(iOS and Android) applications) roles</h6>
+<h6 align="center">I'm currently learning Agentic AI because I'm interested in automation and want to understand how agents can help with everyday tasks. interested and experienced in building low-latency, scalable applications, and love to work closely with cloud infrastructure and database optimization. and I'm open to FTE roles in Cloud computing, DevOps, Full stack with AI and Dev (web and mobile(iOS and Android) applications) roles</h6>
 
 # Tech Stack:
 
@@ -43,8 +43,8 @@ Object-Oriented Programming (OOP) · Database Management Systems (DBMS) · Opera
 ## Open Source Contributions
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PRs_raised-7-58A6FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Merged-4-2EA043?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PRs_raised-9-58A6FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Merged-6-2EA043?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Open-3-DBAB09?style=for-the-badge" />
 </p>
 
@@ -54,9 +54,11 @@ Object-Oriented Programming (OOP) · Database Management Systems (DBMS) · Opera
 | Merged | keycloak/keycloak | Fix partial group import without a path | [#54029](https://github.com/keycloak/keycloak/pull/54029) |
 | Merged | keycloak/keycloak | Show a confirmation after the password is updated in the account console | [#54248](https://github.com/keycloak/keycloak/pull/54248) |
 | Merged | honojs/middleware | Escape less-than signs in serialized page JSON (inertia) | [#2177](https://github.com/honojs/middleware/pull/2177) |
-| Open | keycloak/keycloak | Send the exact flag explicitly in admin console user attribute search | [#54315](https://github.com/keycloak/keycloak/pull/54315) |
+| Merged | keycloak/keycloak | Send the exact flag explicitly in admin console user attribute search | [#54315](https://github.com/keycloak/keycloak/pull/54315) |
+| Merged | tchiotludo/akhq | showBytes fix for NaN and out-of-range values | [#3308](https://github.com/tchiotludo/akhq/pull/3308) |
+| Open | keycloak/keycloak | Support long expiration values in action token constructors | [#54847](https://github.com/keycloak/keycloak/pull/54847) |
+| Open | keycloak/keycloak | Fix missing throw in LinkedAccountsResource and NPE in V1 token exchange | [#55141](https://github.com/keycloak/keycloak/pull/55141) |
 | Open | honojs/middleware | Session invalidation fix in @hono/oidc-auth | [#2175](https://github.com/honojs/middleware/pull/2175) |
-| Open | tchiotludo/akhq | showBytes fix for NaN and out-of-range values | [#3308](https://github.com/tchiotludo/akhq/pull/3308) |
 
 - honojs/hono - found a mount() path bug with parameterized routes ([issue #5546](https://github.com/honojs/hono/issues/5546))
 
