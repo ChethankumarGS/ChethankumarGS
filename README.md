@@ -13,7 +13,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Java+%7C+Python+%7C+MERN+Stack;Cloud+%26+DevOps+on+AWS;Building+low-latency%2C+scalable+systems;Building+Sarathi+-+an+Android+scholarship+app" alt="Typing SVG" />
 </p>
 <h5 align="center">SWE Intern @ Mysa (Fintech) '26 | Full Stack &amp; DevOps Intern @ TechSonIX Solutions '25 | Full Stack Dev Intern @ InLighnX Global '25 | B.E. Information Science and Engineering, Dayananda Sagar College of Engineering '26</h5>
-<h6 align="center">I'm currently learning Agentic AI because I'm interested in automation and want to understand how agents can help with everyday tasks. interested and experienced in building low-latency, scalable applications, and love to work closely with cloud infrastructure and database optimization. and I'm open to FTE roles in Cloud computing, DevOps, Full stack with AI and Dev (web and mobile(iOS and Android) applications) roles</h6>
+<h6 align="center">I'm currently learning Agentic AI because I'm interested in automation and want to understand how agents can help with everyday tasks. I'm interested and experienced in building low-latency, scalable applications, and love to work closely with cloud infrastructure and database optimization. and I'm open to FTE roles in Cloud computing, DevOps, Full stack with AI and Dev (web and mobile(iOS and Android) applications) roles</h6>
 
 # Tech Stack:
 
