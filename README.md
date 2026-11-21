@@ -43,7 +43,7 @@ Object-Oriented Programming (OOP) · Database Management Systems (DBMS) · Opera
 ## Open Source Contributions
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PRs_raised-10-58A6FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PRs_raised-11-58A6FF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Merged-6-2EA043?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Open-4-DBAB09?style=for-the-badge" />
 </p>
@@ -58,10 +58,11 @@ Object-Oriented Programming (OOP) · Database Management Systems (DBMS) · Opera
 | Merged | tchiotludo/akhq | showBytes fix for NaN and out-of-range values | [#3308](https://github.com/tchiotludo/akhq/pull/3308) |
 | Open | keycloak/keycloak | Support long expiration values in action token constructors | [#54847](https://github.com/keycloak/keycloak/pull/54847) |
 | Open | keycloak/keycloak | Fix missing throw in LinkedAccountsResource and NPE in V1 token exchange | [#55141](https://github.com/keycloak/keycloak/pull/55141) |
-| Open | keycloak/keycloak | Set offline refresh token iat after creating the offline session | [#55406](https://github.com/keycloak/keycloak/pull/55406) |
+| Open | keycloak/keycloak | Re-stamp the offline refresh token after the offline session is created | [#55406](https://github.com/keycloak/keycloak/pull/55406) |
 | Open | honojs/middleware | Session invalidation fix in @hono/oidc-auth | [#2175](https://github.com/honojs/middleware/pull/2175) |
 
 - honojs/hono - found a mount() path bug with parameterized routes ([issue #5546](https://github.com/honojs/hono/issues/5546))
+- keycloak/keycloak - [#54234](https://github.com/keycloak/keycloak/pull/54234) closed unmerged: auto-closed by a force-push and replaced by the merged #54248
 
 # Featured Projects:
 
