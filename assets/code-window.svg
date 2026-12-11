@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="190" viewBox="0 0 240 190" role="img" aria-label="">
+  <title>code window</title>
+  <defs>
+    <linearGradient id="win" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101725"/><stop offset="1" stop-color="#0C121D"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity="0.5"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0.35"/>
+    </linearGradient>
+    <style>
+      @keyframes bl { 0%,45%{opacity:1} 50%,95%{opacity:0} 100%{opacity:1} }
+      .k { animation: bl 1.05s steps(1,end) infinite; }
+      @media (prefers-reduced-motion: reduce) { .k { animation:none; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="238" height="188" rx="12" fill="url(#win)" stroke="#1F2A37"/>
+  <path d="M1 13a12 12 0 0 1 12-12h214a12 12 0 0 1 12 12v22H1z" fill="#141C2B"/>
+  <circle cx="20" cy="18" r="4" fill="#FF5F57" fill-opacity="0.8"/>
+  <circle cx="34" cy="18" r="4" fill="#FEBC2E" fill-opacity="0.8"/>
+  <circle cx="48" cy="18" r="4" fill="#28C840" fill-opacity="0.8"/>
+  <text x="228" y="22" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8B949E">chethan.ts</text>
+  <rect x="28" y="86" width="120" height="8" rx="4" fill="#22D3EE" fill-opacity="0.55"/><rect x="42" y="106" width="150" height="8" rx="4" fill="#58A6FF" fill-opacity="0.55"/><rect x="56" y="126" width="90" height="8" rx="4" fill="#A78BFA" fill-opacity="0.55"/><rect x="42" y="146" width="170" height="8" rx="4" fill="#34D399" fill-opacity="0.55"/><rect x="28" y="166" width="60" height="8" rx="4" fill="#8B949E" fill-opacity="0.55"/>
+  <rect class="k" x="96" y="164" width="9" height="12" rx="2" fill="#22D3EE"/>
+</svg>
