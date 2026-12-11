@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://chethankumar.vercel.app" title="Visit my portfolio">
-    <img src="./assets/header-banner.svg" alt="Chethan Kumar - backend, cloud and systems engineer" width="100%" />
+    <img src="./assets/header-banner.png" alt="Chethan Kumar - backend, cloud and systems engineer" width="100%" />
   </a>
 </div>
 
