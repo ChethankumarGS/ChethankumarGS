@@ -47,7 +47,7 @@ I like the part of software that has to hold up: services that stay fast under l
 
 - SWE Intern at **Mysa** (fintech) from March to September 2026; before that full-stack and DevOps internships at **TechSonIX Solutions** and **InLighnX Global**
 - I build with **Java, Python and TypeScript** on **Postgres, MongoDB and Redis**, and ship on **AWS, Docker and Kubernetes**
-- I send fixes upstream when I find something broken: **7 merged PRs** in Keycloak, Hono and AKHQ
+- I send fixes upstream when I find something broken: **8 merged PRs** in Keycloak, Hono and AKHQ
 - Currently learning **Agentic AI** and where agents actually fit into real workflows
 - Open to full-time roles in **cloud, DevOps, backend and full-stack + AI**
 
@@ -89,8 +89,8 @@ I like the part of software that has to hold up: services that stay fast under l
 ### Open source
 
 <p align="center">
-  <img src="https://img.shields.io/badge/External_PRs-13-58A6FF?style=for-the-badge" alt="13 external PRs" />
-  <img src="https://img.shields.io/badge/Merged-7-2EA043?style=for-the-badge" alt="7 merged" />
+  <img src="https://img.shields.io/badge/External_PRs-14-58A6FF?style=for-the-badge" alt="14 external PRs" />
+  <img src="https://img.shields.io/badge/Merged-8-2EA043?style=for-the-badge" alt="8 merged" />
   <img src="https://img.shields.io/badge/Open-4-DBAB09?style=for-the-badge" alt="4 open" />
 </p>
 
@@ -102,10 +102,11 @@ I like the part of software that has to hold up: services that stay fast under l
 | Merged | keycloak/keycloak | Show a confirmation after the password is updated in the account console | [#54248](https://github.com/keycloak/keycloak/pull/54248) |
 | Merged | keycloak/keycloak | Send the exact flag explicitly in admin console user attribute search | [#54315](https://github.com/keycloak/keycloak/pull/54315) |
 | Merged | honojs/middleware | Escape less-than signs in serialized page JSON (inertia) | [#2177](https://github.com/honojs/middleware/pull/2177) |
+| Merged | honojs/middleware | Delete the domain-scoped session cookie on invalidation in @hono/oidc-auth | [#2175](https://github.com/honojs/middleware/pull/2175) |
 | Merged | tchiotludo/akhq | Handle NaN and out-of-range values in showBytes | [#3308](https://github.com/tchiotludo/akhq/pull/3308) |
 | Open | keycloak/keycloak | Support long expiration values in action token constructors | [#54847](https://github.com/keycloak/keycloak/pull/54847) |
 | Open | keycloak/keycloak | Fix missing throw in LinkedAccountsResource and NPE in V1 token exchange | [#55141](https://github.com/keycloak/keycloak/pull/55141) |
-| Open | honojs/middleware | Delete the domain-scoped session cookie on invalidation in @hono/oidc-auth | [#2175](https://github.com/honojs/middleware/pull/2175) |
+| Open | keycloak/keycloak | Skip authentication executions whose flow does not exist | [#56302](https://github.com/keycloak/keycloak/pull/56302) |
 | Open | mozarkai/optics-framework | Cover the deprecated Press Checkbox and Press Radio Button aliases | [#1834](https://github.com/mozarkai/optics-framework/pull/1834) |
 
 - honojs/hono: found a `mount()` path bug with parameterized routes ([issue #5546](https://github.com/honojs/hono/issues/5546))
