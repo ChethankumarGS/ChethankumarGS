@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.gif" alt="Chethan Kumar" width="1440" />
+  <img src="./banner.gif" alt="Chethan Kumar" width="430" />
 </div>
 
 <h3 align="center">
