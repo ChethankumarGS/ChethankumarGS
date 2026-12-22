@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="./banner.gif" alt="Chethan Kumar" width="1440" />
+</div>
+
+<div align="center">
   <a href="https://chethankumar.vercel.app" title="Visit my portfolio">
     <img src="./assets/header-banner.png" alt="Chethan Kumar - backend, cloud and systems engineer" width="100%" />
   </a>
