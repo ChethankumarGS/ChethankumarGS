@@ -2,12 +2,6 @@
   <img src="./banner.gif" alt="Chethan Kumar" width="1440" />
 </div>
 
-<div align="center">
-  <a href="https://chethankumar.vercel.app" title="Visit my portfolio">
-    <img src="./assets/header-banner.png" alt="Chethan Kumar - backend, cloud and systems engineer" width="100%" />
-  </a>
-</div>
-
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I%27m+Chethan;Backend+%26+Cloud+Engineer;B.E.+Information+Science+%2726;Building+low-latency+systems;Learning+Agentic+AI" alt="Typing SVG" />
 </h3>
